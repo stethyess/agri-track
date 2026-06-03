@@ -1,0 +1,79 @@
+.input {
+  min-height: 44px;
+  width: 100%;
+  border-radius: 0.5rem;
+  border: 1px solid rgb(203 213 225);
+  background: white;
+  padding: 0.625rem 0.875rem;
+  color: rgb(15 23 42);
+  outline: none;
+  transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.input:focus {
+  border-color: rgb(5 150 105);
+  box-shadow: 0 0 0 3px rgb(16 185 129 / 0.16);
+}
+
+.primary-btn,
+.secondary-btn,
+.danger-btn {
+  display: inline-flex;
+  min-height: 42px;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.5rem;
+  padding: 0.625rem 1rem;
+  font-weight: 800;
+  transition: transform 160ms ease, background-color 160ms ease, box-shadow 160ms ease;
+}
+
+.primary-btn {
+  background: rgb(4 120 87);
+  color: white;
+  box-shadow: 0 12px 22px rgb(4 120 87 / 0.18);
+}
+
+.primary-btn:hover {
+  background: rgb(6 95 70);
+  transform: translateY(-1px);
+}
+
+.secondary-btn {
+  background: rgb(236 253 245);
+  color: rgb(6 95 70);
+}
+
+.secondary-btn:hover {
+  background: rgb(209 250 229);
+}
+
+.danger-btn {
+  background: rgb(254 242 242);
+  color: rgb(185 28 28);
+}
+
+.danger-btn:hover {
+  background: rgb(254 226 226);
+}
+
+.conic-gradient {
+  background: conic-gradient(from 210deg, #15803d 0deg, #65a30d 260deg, #e2e8f0 260deg);
+}
+
+@media print {
+  aside,
+  header,
+  button {
+    display: none !important;
+  }
+
+  .lg\:pl-72 {
+    padding-left: 0 !important;
+  }
+
+  body {
+    background: white !important;
+  }
+}
